@@ -1,0 +1,66 @@
+<p><a href="/paths-of-glory/diy-setup.html" target="_blank" rel="noopener">打开可点地图的 DIY 初设编辑器</a>（导出模板后，在对局准备阶段导入）</p>
+<p><label><input id="pog-diy-create-mode" type="checkbox" name="diy_mode" value="true">POG DIY 模式（先完成初设准备，再开始对局）</label><input id="pog-diy-prepare" type="hidden" name="diy_prepare" value="true" disabled></p>
+<p id="pog-diy-create-status" role="status" aria-live="polite">DIY初设在进入对局后通过扳手编辑或导入。完整模板不随建局提交，大厅只显示简短模式选项。</p>
+<section id="pog-prewar-create" style="margin:16px 0">
+<p><label><input id="pog-prewar-enable" type="checkbox">使用战前变体（独立于 DIY）</label> · <a href="/paths-of-glory/info/prewar.html" target="_blank" rel="noopener">变体规则</a></p>
+<details id="pog-prewar-options"><summary>战前变体设置 · 默认全部史实线</summary>
+<fieldset id="pog-prewar-fields" disabled style="border:0;padding:4px 0">
+<label>选择方式 <select name="prewar_mode" id="pog-prewar-method"><option value="manual">逐国指定</option><option value="random">逐国掷骰（建局时公布结果）</option></select></label>
+<div id="pog-prewar-country-options"><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">比利时</span><select name="prewar_be" data-prewar-country="be" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">比协合作（+1 VP）</option><option value="2">守卫列日（+1 VP）</option><option value="3">国王投降（-3 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">英国</span><select name="prewar_br" data-prewar-country="br" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">增援远征军（+1 VP）</option><option value="2">登陆北德意志（+0 VP）</option><option value="3">波罗的海奇袭（+0 VP）</option><option value="4">不列颠迟疑（-1 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">法国</span><select name="prewar_fr" data-prewar-country="fr" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">米歇尔方案（+2 VP）</option><option value="2">霞飞启用预备役（+1 VP）</option><option value="3">更早的三年法案（+2 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">意大利</span><select name="prewar_it" data-prewar-country="it" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">意大利迟疑（-1 VP）</option><option value="2">意大利冒进（+2 VP）</option><option value="3">意大利加入同盟（+0 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">俄罗斯</span><select name="prewar_ru" data-prewar-country="ru" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">十九号方案（+1 VP）</option><option value="2">米哈伊尔沙皇（+2 VP）</option><option value="3">俄军动员不力（-2 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">美国</span><select name="prewar_us" data-prewar-country="us" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">罗斯福总统（+3 VP）</option><option value="2">准战争状态（+1 VP）</option><option value="3">山姆大叔随时待命（+4 VP）</option><option value="4">威尔逊妥协（+0 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">奥匈帝国</span><select name="prewar_ah" data-prewar-country="ah" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">俄罗斯方案（-1 VP）</option><option value="2">巴尔干方案（-1 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">德国</span><select name="prewar_ge" data-prewar-country="ge" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">更强的右翼（-1 VP）</option><option value="2">陆权优先（+0 VP）</option><option value="3">海军大建（+0 VP）</option><option value="4">老毛奇方案（-3 VP）</option></select></label><label style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0"><span style="width:90px">土耳其</span><select name="prewar_tu" data-prewar-country="tu" style="max-width:100%"><option value="0">史实线（无变化）</option><option value="1">土耳其改革（-2 VP）</option><option value="2">土耳其晚战（-1 VP）</option><option value="3">土耳其早战（-1 VP）</option><option value="4">圣战（-1 VP）</option></select></label></div>
+<p>每国最多一项。所列 VP 只在最终计分时计算，不参与自动胜利判定。意大利迟疑须同时满足两项条件；老毛奇方案优先于其他英比选项。</p>
+</fieldset><p id="pog-prewar-status" role="status" aria-live="polite">未启用，普通对局不提交战前选项。</p></details></section>
+<style>
+    .hide { display: none; }
+    .scenario_info { display: none; }
+    .scenario_info.show { display: block; }
+</style>
+
+<div class="scenario_info" id="Historical">
+<p>
+“历史”剧本提供最长 20 回合的完整对局，经过精心平衡，适用于竞技对局。剧本详情见 <a href="/paths-of-glory/info/rules.html#page6">《光荣之路》规则书</a>第 5.7 节。
+</div>
+
+<div class="scenario_info" id="The Great War">
+<p>
+“大战”是从第 11 回合开始的短剧本，专为 2024 年世界桌游锦标赛设计。详情见该赛事提供的 <a href="https://www.boardgamers.org/downloads/WBC2025Preview-PathsofGloryGreatWarScenario.pdf">“大战”剧本说明</a>。
+</div>
+
+<div id="valiant_variant">
+<p>
+<label><input type="checkbox" value="true" name="valiant">使用替换可选牌</label> (<a href="/paths-of-glory/info/valiant.html">规则说明</a>)
+<label><input type="checkbox" value="true" name="english_cards" />使用英文卡牌</label>
+</div>
+
+<p>
+<label><input type="checkbox" value="true" name="no_supply_warnings">不使用补给警告和回退</label>
+
+<script>
+(function(){
+const specs=[{"id": "be", "name": "比利时", "variants": [["比协合作", 1, [1]], ["守卫列日", 1, [2]], ["国王投降", -3, [3]]]}, {"id": "br", "name": "英国", "variants": [["增援远征军", 1, [1]], ["登陆北德意志", 0, [2]], ["波罗的海奇袭", 0, [3]], ["不列颠迟疑", -1, [4]]]}, {"id": "fr", "name": "法国", "variants": [["米歇尔方案", 2, [1]], ["霞飞启用预备役", 1, [2]], ["更早的三年法案", 2, [3]]]}, {"id": "it", "name": "意大利", "variants": [["意大利迟疑", -1, [1]], ["意大利冒进", 2, [2]], ["意大利加入同盟", 0, [3]]]}, {"id": "ru", "name": "俄罗斯", "variants": [["十九号方案", 1, [1]], ["米哈伊尔沙皇", 2, [2]], ["俄军动员不力", -2, [3]]]}, {"id": "us", "name": "美国", "variants": [["罗斯福总统", 3, [1]], ["准战争状态", 1, [2]], ["山姆大叔随时待命", 4, [3]], ["威尔逊妥协", 0, [4]]]}, {"id": "ah", "name": "奥匈帝国", "variants": [["俄罗斯方案", -1, [1, 2]], ["巴尔干方案", -1, [3]]]}, {"id": "ge", "name": "德国", "variants": [["更强的右翼", -1, [1]], ["陆权优先", 0, [2]], ["海军大建", 0, [3]], ["老毛奇方案", -3, [4]]]}, {"id": "tu", "name": "土耳其", "variants": [["土耳其改革", -2, [1]], ["土耳其晚战", -1, [2]], ["土耳其早战", -1, [3]], ["圣战", -1, [4]]]}],enabled=document.getElementById('pog-prewar-enable'),fields=document.getElementById('pog-prewar-fields'),method=document.getElementById('pog-prewar-method'),detail=document.getElementById('pog-prewar-options'),status=document.getElementById('pog-prewar-status'),countries=document.getElementById('pog-prewar-country-options'),diy=document.getElementById('pog-diy-create-mode'),scenario=document.querySelector('select[name=scenario]'),host=document.getElementById('pog-prewar-create');
+const options=document.getElementById('valiant_variant');if(options)options.after(host);
+function update(){const available=scenario.value==='Historical',active=enabled.checked&&available;enabled.disabled=!available;fields.disabled=!active;enabled.setCustomValidity(active&&diy.checked?'战前变体与DIY独立，请只启用一种模式':'');countries.hidden=method.value==='random';for(const select of countries.querySelectorAll('select'))select.disabled=!active||method.value==='random';
+if(!available){status.textContent='战前变体仅适用于1914年历史剧本，当前不提交相关选项。';return;}if(!active){status.textContent='未启用，普通对局不提交战前选项。';return;}if(diy.checked){status.textContent='请关闭DIY或战前变体，两者不混用。';return;}if(method.value==='random'){status.textContent='建局时按文档骰点表为九国各掷一次；老毛奇方案覆盖其他英比选项。';return;}const values=Object.fromEntries([...countries.querySelectorAll('select')].map(e=>[e.dataset.prewarCountry,Number(e.value)]));const mol=values.ge===4;let delta=0;for(const s of specs)if(!(mol&&['be','br'].includes(s.id)))delta+=s.variants[values[s.id]-1]?.[1]||0;status.textContent='最终计分修正：'+(delta>=0?'+':'')+delta+' VP（自动胜利不受影响）'+(mol?'；老毛奇方案优先，英国、比利时的其他选项不生效且不计分。':'。');}
+enabled.addEventListener('change',()=>{if(enabled.checked)detail.open=true;update();});fields.addEventListener('change',update);diy.addEventListener('change',update);scenario.addEventListener('change',update);const form=enabled.closest('form');form?.addEventListener('submit',e=>{update();if(!enabled.checkValidity())e.preventDefault();},true);form?.addEventListener('reset',()=>queueMicrotask(update));window.addEventListener('pageshow',update);update();
+})();
+
+(function(){
+ const mode=document.getElementById('pog-diy-create-mode'),prepare=document.getElementById('pog-diy-prepare');
+ for(const option of document.querySelector("select[name='scenario']")?.options||[]){const id=option.value,label=({Historical:'历史','The Great War':'大战'})[id];if(label){option.value=id;option.textContent=label;}}
+ function update(){prepare.disabled=!mode.checked;}
+ mode.addEventListener('change',update);const form=mode.closest('form');form?.addEventListener('submit',update,true);form?.addEventListener('reset',()=>queueMicrotask(update));window.addEventListener('pageshow',update);update();
+})();
+let scenario = document.querySelector("select[name='scenario']");
+scenario.onchange = function (evt) {
+    document.querySelectorAll(".scenario_info").forEach(e=>e.classList.remove("show"));
+    document.getElementById(scenario.value).classList.add("show");
+    switch (scenario.value) {
+        case "Historical":
+            document.querySelector("#valiant_variant").classList.remove("hide");
+            break;
+        case "The Great War":
+            document.querySelector("#valiant_variant").classList.add("hide");
+            break;
+    }
+}
+scenario.onchange();
+</script>
